@@ -1,0 +1,10 @@
+1、实时操作系统RTOS：uCOS、RTT、FreeRTOS
+2、SVM系统，SVN、GIT
+3、Linux进程间通信、pthread多线程编程、Linux网络编程、嵌入式Linux驱动、嵌入式Linux的UI开发
+4、视频处理SOC架构
+5、去噪、边缘提取、图像识别等图像处理算法
+6、音频处理经验
+7、伺服控制算法
+8、车载CAN总线协议
+9、FOC控制策略、SVPWM调制、工业PID算法
+10、网络协议TCP/IP、UDP、MQTT、HTTP
